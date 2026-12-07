@@ -1,0 +1,50 @@
+{
+  "source_url": "https://huggingface.co/datasets/takala/financial_phrasebank/resolve/main/data/FinancialPhraseBank-v1.0.zip",
+  "archive_sha256": "0e1a06c4900fdae46091d031068601e3773ba067c7cecb5b0da1dcba5ce989a6",
+  "subsets": {
+    "all_agree": {
+      "raw_rows": 2264,
+      "duplicate_sentences": 5,
+      "label_conflicts": 0,
+      "clean_rows": 2259,
+      "class_counts": {
+        "neutral": 1386,
+        "positive": 570,
+        "negative": 303
+      }
+    },
+    "75_agree": {
+      "raw_rows": 3453,
+      "duplicate_sentences": 5,
+      "label_conflicts": 0,
+      "clean_rows": 3448,
+      "class_counts": {
+        "neutral": 2141,
+        "positive": 887,
+        "negative": 420
+      }
+    },
+    "66_agree": {
+      "raw_rows": 4217,
+      "duplicate_sentences": 6,
+      "label_conflicts": 0,
+      "clean_rows": 4211,
+      "class_counts": {
+        "neutral": 2529,
+        "positive": 1168,
+        "negative": 514
+      }
+    },
+    "50_agree": {
+      "raw_rows": 4846,
+      "duplicate_sentences": 8,
+      "label_conflicts": 2,
+      "clean_rows": 4838,
+      "class_counts": {
+        "neutral": 2872,
+        "positive": 1362,
+        "negative": 604
+      }
+    }
+  }
+}

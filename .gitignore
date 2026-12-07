@@ -1,0 +1,22 @@
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Raw downloaded archives (script downloads on demand; cleaned CSV is committed)
+data/raw/
+
+# Large PyTorch checkpoints (keep final lightweight artifacts or document download)
+models/checkpoints/
+models/onnx/model_fp32.onnx
+onnx_bundle.zip
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.env
+

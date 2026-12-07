@@ -1,0 +1,108 @@
+{
+  "classical": {
+    "model_name": "Word+Char TF-IDF + Calibrated LinearSVC",
+    "hyperparameters": {
+      "C": 0.5,
+      "class_weight": "balanced",
+      "calibration": "sigmoid_cv5"
+    },
+    "dataset": "FinancialPhraseBank-v1.0 (Sentences_50Agree, deduplicated)",
+    "split": {
+      "train": 2902,
+      "val": 968,
+      "test": 968,
+      "seed": 42
+    },
+    "cv5_macro_f1_mean": 0.7375,
+    "cv5_macro_f1_std": 0.0122,
+    "val_metrics": {
+      "macro_f1": 0.7257,
+      "weighted_f1": 0.7668,
+      "accuracy": 0.7738,
+      "negative_recall": 0.5702,
+      "per_class_f1": {
+        "negative": 0.6832,
+        "neutral": 0.8365,
+        "positive": 0.6574
+      },
+      "confusion_matrix": [
+        [
+          69,
+          40,
+          12
+        ],
+        [
+          6,
+          514,
+          54
+        ],
+        [
+          6,
+          101,
+          166
+        ]
+      ]
+    },
+    "test_metrics": {
+      "macro_f1": 0.7328,
+      "weighted_f1": 0.7733,
+      "accuracy": 0.78,
+      "negative_recall": 0.6198,
+      "per_class_f1": {
+        "negative": 0.6881,
+        "neutral": 0.8397,
+        "positive": 0.6708
+      },
+      "confusion_matrix": [
+        [
+          75,
+          36,
+          10
+        ],
+        [
+          16,
+          516,
+          43
+        ],
+        [
+          6,
+          102,
+          164
+        ]
+      ]
+    },
+    "train_seconds": 1.7,
+    "cpu_latency_ms_per_sample": 6.367,
+    "artifact_path": "models/tfidf_pipeline.bin",
+    "artifact_size_mb": 4.81
+  },
+  "recommended_backend": "onnx_transformer_int8",
+  "transformer_onnx": {
+    "model_name": "distilbert-base-uncased (PyTorch fine-tuned -> ONNX INT8)",
+    "hyperparameters": {
+      "backbone": "distilbert-base-uncased",
+      "lr": 5e-05,
+      "dropout": 0.3,
+      "epochs": 4,
+      "max_length": 128,
+      "class_weighted_loss": true
+    },
+    "val_macro_f1": 0.8335,
+    "pytorch_test_metrics": {
+      "macro_f1": 0.8254,
+      "weighted_f1": 0.8395,
+      "accuracy": 0.8399,
+      "negative_recall": 0.876
+    },
+    "onnx_int8_test_metrics": {
+      "macro_f1": 0.818,
+      "weighted_f1": 0.8297,
+      "accuracy": 0.8316,
+      "negative_recall": 0.9008
+    },
+    "fp32_size_mb": 255.55,
+    "int8_size_mb": 64.27,
+    "cpu_latency_ms_per_sample": 25.21,
+    "artifact_path": "models/onnx/model_int8.onnx"
+  }
+}

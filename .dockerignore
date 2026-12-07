@@ -1,0 +1,17 @@
+.venv/
+.git/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+data/
+notebooks/
+tests/
+notebook.ipynb
+train.py
+test.py
+models/checkpoints/
+models/onnx/model_fp32.onnx
+onnx_bundle.zip
+README.md
+

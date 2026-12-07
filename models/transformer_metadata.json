@@ -1,0 +1,28 @@
+{
+  "model_name": "distilbert-base-uncased (PyTorch fine-tuned -> ONNX INT8)",
+  "hyperparameters": {
+    "backbone": "distilbert-base-uncased",
+    "lr": 5e-05,
+    "dropout": 0.3,
+    "epochs": 4,
+    "max_length": 128,
+    "class_weighted_loss": true
+  },
+  "val_macro_f1": 0.8335,
+  "pytorch_test_metrics": {
+    "macro_f1": 0.8254,
+    "weighted_f1": 0.8395,
+    "accuracy": 0.8399,
+    "negative_recall": 0.876
+  },
+  "onnx_int8_test_metrics": {
+    "macro_f1": 0.818,
+    "weighted_f1": 0.8297,
+    "accuracy": 0.8316,
+    "negative_recall": 0.9008
+  },
+  "fp32_size_mb": 255.55,
+  "int8_size_mb": 64.27,
+  "cpu_latency_ms_per_sample": 25.21,
+  "artifact_path": "models/onnx/model_int8.onnx"
+}
